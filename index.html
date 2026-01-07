@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アルコールチェック（デモ）</title>
+<style>
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background:#f5f5f5;
+  padding:15px;
+}
+h1 {
+  font-size:20px;
+}
+label {
+  display:block;
+  margin-top:12px;
+}
+input, select, textarea, button {
+  width:100%;
+  padding:10px;
+  margin-top:5px;
+  font-size:16px;
+}
+.signature {
+  border:1px solid #ccc;
+  padding:15px;
+  margin-top:10px;
+  text-align:center;
+  background:#fff;
+}
+button {
+  margin-top:20px;
+  background:#007aff;
+  color:#fff;
+  border:none;
+  border-radius:6px;
+}
+</style>
+</head>
+<body>
+
+<h1>アルコールチェック（デモ）</h1>
+
+<label>氏名
+<input type="text" placeholder="例：勝間田 太郎">
+</label>
+
+<label>日付
+<input type="date">
+</label>
+
+<label>開始時間
+<input type="time">
+</label>
+
+<label>終了時間
+<input type="time">
+</label>
+
+<label>アルコールチェック（必須）
+<select required>
+  <option value="">選択してください</option>
+  <option>異常なし</option>
+  <option>反応あり</option>
+</select>
+</label>
+
+<label>備考
+<textarea rows="3"></textarea>
+</label>
+
+<div class="signature">
+  <p>署名（ハンコ風）</p>
+  <input type="text" placeholder="例：勝間田">
+</div>
+
+<button onclick="alert('デモなので保存はされません')">
+提出
+</button>
+
+</body>
+</html>
